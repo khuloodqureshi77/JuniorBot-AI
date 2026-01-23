@@ -1,0 +1,46 @@
+{
+  "video_id": "dQw4w9WgXcQ",
+  "title": "Introduction to Physics - Newton's Laws",
+  "topic": "physics",
+  "duration": 1800,
+  "url": "https://youtube.com/watch?v=dQw4w9WgXcQ",
+  "transcript": "Welcome to our introduction to physics. Today we'll be discussing Newton's three laws of motion. These fundamental principles govern how objects move in our universe. Let's start with Newton's First Law, also known as the Law of Inertia...",
+  "clips": [
+    {
+      "start_time": 30,
+      "end_time": 90,
+      "topic": "newton_laws",
+      "description": "Explanation of Newton's First Law - Objects at rest stay at rest unless acted upon by an external force"
+    },
+    {
+      "start_time": 120,
+      "end_time": 180,
+      "topic": "force_motion",
+      "description": "Real-life examples of Newton's First Law - car stopping, book sliding on table"
+    },
+    {
+      "start_time": 240,
+      "end_time": 300,
+      "topic": "newton_laws",
+      "description": "Introduction to Newton's Second Law - Force equals mass times acceleration"
+    },
+    {
+      "start_time": 360,
+      "end_time": 420,
+      "topic": "mathematics",
+      "description": "Mathematical formula F = ma and how to calculate force"
+    },
+    {
+      "start_time": 480,
+      "end_time": 540,
+      "topic": "newton_laws",
+      "description": "Newton's Third Law - For every action there is an equal and opposite reaction"
+    },
+    {
+      "start_time": 600,
+      "end_time": 660,
+      "topic": "real_life_examples",
+      "description": "Examples of Newton's Third Law - rocket propulsion, swimming, walking"
+    }
+  ]
+} 

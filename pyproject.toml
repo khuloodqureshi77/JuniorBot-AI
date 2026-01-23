@@ -1,0 +1,31 @@
+[project]
+name = "complete-fyp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic==1.16.4",
+    "chromadb==1.0.15",
+    "email-validator==2.2.0",
+    "fastapi==0.116.1",
+    "langchain==0.3.27",
+    "langchain-openai==0.3.28",
+    "langgraph==0.6.3",
+    "numpy==2.3.2",
+    "openai==1.99.1",
+    "pandas==2.3.1",
+    "passlib[bcrypt]==1.7.4",
+    "psycopg2-binary==2.9.10",
+    "pydantic>=2.7.4",
+    "python-dateutil==2.9.0.post0",
+    "python-dotenv==1.1.1",
+    "python-jose[cryptography]==3.5.0",
+    "python-multipart==0.0.20",
+    "pytube==15.0.0",
+    "requests>=2.31.0",
+    "scikit-learn==1.7.1",
+    "sqlalchemy==2.0.42",
+    "uvicorn==0.35.0",
+    "youtube-transcript-api==1.2.2",
+]
